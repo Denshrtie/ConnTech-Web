@@ -1,0 +1,11 @@
+Hello! This is Denisse. 
+
+This ConnTech Website is made from scratch using HTML and CSS. 
+I apologize for any mess that my code has, and this is my first
+scratch mini-project. 
+
+I have yet adjusted the media queries, but I am planning to learn
+Tailwind CSS for responsive layout. So currently, this website is 
+only designed for 1920 x 1080 screen sizes. 
+
+Thank you for understanding. 

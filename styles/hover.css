@@ -1,0 +1,137 @@
+.Schedule:hover, .Progress:hover, 
+.Feed:hover, .Messages:hover, 
+.Settings:hover, .About:hover, .Logout:hover { 
+  cursor: pointer;
+}
+
+.Progress:hover, 
+.Feed:hover, .Messages:hover, 
+.Settings:hover, .About:hover, .Logout:hover {
+  transition: opacity 0.2s;
+  opacity: 0.5;
+}
+
+.Progress:active, 
+.Feed:active, .Messages:active, 
+.Settings:active, .About:active, .Logout:active {
+  transition: background-color 0.3s;
+  opacity: 1;
+  background-color: rgb(235, 235, 235);
+  box-shadow: 2px 2px 8px 0.5px rgb(139, 139, 139);
+}
+
+.middleright-grid:hover {
+  cursor: default;
+}
+
+.notificationbox:active, .youreventbox:active 
+.notificationbox:hover, .youreventbox:hover
+.event-1:hover, .event-2:hover, .event-3:hover,
+.event-1:active, .event-2:active, .event-3:active,
+.moretext:hover, .progressbox1:hover {
+  transition: opacity 0.1s;
+}
+
+.notificationbox:hover, .youreventbox:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.notificationbox:active, .youreventbox:active {
+  opacity: 0.5;
+}
+
+.event-1:hover, .event-2:hover, .event-3:hover,
+.progressbox1:hover, .progressbox2:hover, .progressbox3:hover,
+.progressbox4:hover, .arrow:hover, .user-name:hover, .mmyy:hover,
+.day1:hover, .day2:hover, .day3:hover, .day4:hover, .day5:hover,
+.day6:hover, .day7:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.event-1:active, .event-2:active, .event-3:active,
+.progressbox1:active, .progressbox2:active, .progressbox3:active,
+.progressbox4:active, .user-name:active {
+  opacity: 0.5;
+}
+
+.moretext:hover, .moretext2:hover, .more-categories:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.moretext:active, .moretext2:active, .more-categories:active {
+  color: black;
+  background-color: rgb(210, 176, 228);
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px 0.5px rgb(139, 139, 139);
+}
+
+.pfpcontainer1:active, .pfpcontainer2:active, .pfpcontainer3:active {
+  opacity: 0.6;
+}
+
+.arrow:active {
+  background-color: rgb(210, 176, 228);
+}
+
+.user-desc:hover, .arrowleft:hover, .arrowright:hover {
+  transition: opacity 0.1s;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.user-desc:active {
+  transition: opacity 0.1s;
+  opacity: 1;
+}
+
+.user-pfp:hover {
+  transition: opacity 0.1s;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.user-pfp:active {
+  opacity: 1;
+  box-shadow: 2px 2px 8px 0.5px rgb(163, 137, 177);
+}
+
+.mmyy:active, .arrowleft:active, .arrowright:active,
+.day1:active, .day2:active, .day3:active, 
+.day4:active, .day5:active, .day6:active, .day7:active {
+  transition: background-color 0.2s;
+  background-color: rgb(210, 176, 228);
+  opacity: 1;
+}
+
+.date1:hover, .date2:hover, .date3:hover, .date4:hover, .date5:hover, 
+.date6:hover, .date7:hover, .date8:hover, .date9:hover, .date10:hover, 
+.date11:hover, .date12:hover, .date14:hover, .date15:hover, .date16:hover, 
+.date17:hover, .date18:hover, .date19:hover, .date20:hover, .date21:hover, 
+.date22:hover, .date23:hover, .date24:hover, .date25:hover, .date26:hover, 
+.date27:hover, .date28:hover, .date29:hover, .date30:hover {
+  cursor: pointer;
+  transition: background-color 0.15s;
+  background-color: rgb(238, 183, 240);
+  border-radius: 50%;
+}
+
+.date1:active, .date2:active, .date3:active, .date4:active, .date5:active, 
+.date6:active, .date7:active, .date8:active, .date9:active, .date10:active, 
+.date11:active, .date12:active, .date14:active, .date15:active, .date16:active, 
+.date17:active, .date18:active, .date19:active, .date20:active, .date21:active, 
+.date22:active, .date23:active, .date24:active, .date25:active, .date26:active, 
+.date27:active, .date28:active, .date29:active, .date30:active {
+  background-color: rgb(228, 149, 230);
+}
+
+.category1box:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.category1box:active {
+  opacity: 0.5;
+}

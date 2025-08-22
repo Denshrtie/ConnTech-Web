@@ -1,0 +1,236 @@
+.rightbox {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 200px;
+  height: auto;
+}
+
+.profilebox {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 45px;
+  margin-top: 25px;
+}
+
+.user-pfp {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.pfpbox {
+  flex: 0;
+  display: flex;
+  margin-right: 40px;
+  align-items: center;
+}
+
+.user-namebox {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.user-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.user-desc {
+  color: gray;
+  margin-top: 2px;
+  font-size: 14px;
+}
+
+.namearrow {
+  display: flex;
+  flex-direction: row;
+}
+
+.arrow {
+  background-color: white;
+  padding: 2px 5px;
+  border-radius: 50%;
+  margin-right: 24px;
+  box-shadow: 2px 2px 8px 0.5px rgb(139, 139, 139);
+}
+
+.calandarrowbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 23px 20px 23px;
+}
+
+.calendarbox {
+  display: flex;
+  width: 100%;
+}
+
+.mmyy {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.maincalendar {
+  flex: 1;
+}
+
+.arrows {
+  display: flex;
+  gap: 20px;
+}
+
+.arrowleft {
+  background-color: rgb(231, 230, 230);
+  padding: 4px 8px 4px 8px;
+  box-shadow: 1px 1px 4px 0.5px rgb(139, 139, 139);
+}
+
+.arrowright {
+  background-color: rgb(231, 230, 230);
+  padding: 4px 8px 4px 8px;
+  box-shadow: 1px 1px 4px 0.5px rgb(139, 139, 139);
+}
+
+.calendar {
+  background-color: white;
+  box-shadow: 2px 2px 8px 0.5px rgb(139, 139, 139);
+  max-width: 360px;
+  margin: 50px 30px 0 34px;
+  overflow: hidden;
+}
+
+.calendarsquare {
+  margin: 0 4px 0 4px;
+  height: 320px;
+  flex: 1;
+}
+
+.daysbox {
+  height: 50px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: center;
+  padding: 0 12px;
+}
+
+.day1, .day2, .day3, .day4, .day5, .day6, .day7 {
+  text-align: center;
+  font-weight: bold;
+}
+
+.daycirc {
+  border: none;
+  background-color: rgb(210, 176, 228);
+  border-radius: 50%;
+}
+
+.calendardates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-auto-rows: 30px;
+  gap: 14px;
+  padding: 0 20px 20px;
+}
+
+.date1, .date2, .date3, .date4, .date5, .date6, .date7, .date8,
+.date9, .date10, .date11, .date12, .date14, .date15, .date16, .date17,
+.date18, .date19, .date20, .date21, .date22, .date23, .date24, .date25,
+.date26, .date27, .date28, .date29, .date30 {
+  display: grid;
+  place-items: center;
+}
+
+.date-start {
+  grid-column-start: 6;
+  place-items: center;
+}
+
+.categorybox {
+  margin: 40px 35px 0 32px;
+  height: auto;
+}
+
+.category1box {
+  background-color: white;
+  box-shadow: 2px 2px 8px 0.5px rgb(139, 139, 139);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  height: 50px;
+  margin-top: 4px;
+  margin-bottom: 24px;
+}
+
+.categoryandmore {
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.categoryimg {
+  flex-shrink: 0;
+}
+
+.categorytext {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.categorytexts2 {
+  flex: 1; 
+  display: flex;
+  margin-left: 12px;
+}
+
+.category-text-cont {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.category-maintext {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.category-arrow {
+  font-size: 18px;
+  font-weight: bold;
+  color: gray;
+  margin-left: auto;   
+  display: flex;
+  align-items: center;
+}
+
+.more-categories {
+  font-weight: bold;
+  color: gray;
+}
+
+.webdevimg {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 8px 0.5px rgb(139, 139, 139);
+}
+
+.courstitle {
+  font-weight: bold;
+}
+
+.categorydesc {
+  margin-top: 4px;
+  font-size: 14px;
+  color: rgb(90, 90, 90);
+}
